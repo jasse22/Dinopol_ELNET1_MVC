@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\dinopol_elnet1_mvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\views\\shared\\_header.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|c:\\users\\miras\\source\\repos\\dinopol_elnet1_mvc\\dinopol_elnet1_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{96CF2FBF-9211-3291-F817-66EAE59A2F5A}|DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj|solutionrelative:dinopol_elnet1_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T13:45:27.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T13:54:36.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Program.cs",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Program.cs",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T13:35:54.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Header.cshtml",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Shared\\_Header.cshtml",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Views\\Shared\\_Header.cshtml",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Shared\\_Header.cshtml",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Views\\Shared\\_Header.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T13:38:27.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAowD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T13:43:26.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DINOPOL_ELNET1_MVC.csproj",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-07T13:30:23.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:27:47.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\appsettings.json",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-07T13:35:08.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T14:17:24.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T14:18:00.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Models\\Student.cs",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T13:14:57.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T14:23:03.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T13:32:47.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DINOPOL_ELNET1_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\DINOPOL_ELNET1_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DINOPOL_ELNET1_MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T13:37:10.47Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

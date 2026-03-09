@@ -1,0 +1,67 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Information System - @ViewData["Title"]</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fce4ec;
+        }
+
+        nav {
+            background: #e91e8c;
+            padding: 12px 30px;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+            nav a {
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+                padding: 8px 16px;
+                border-radius: 20px;
+            }
+
+                nav a:hover {
+                    background: rgba(255,255,255,0.3);
+                }
+
+        .content {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #e91e8c;
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a asp-controller="Home" asp-action="Index">🌸 Student Info</a>
+        <a asp-controller="Student" asp-action="Index">📋 Students</a>
+        <a asp-controller="Student" asp-action="Create">➕ Add Student</a>
+    </nav>
+
+    <partial name="_Header" />
+
+    <div class="content">
+        @RenderBody()
+    </div>
+</body>
+</html>

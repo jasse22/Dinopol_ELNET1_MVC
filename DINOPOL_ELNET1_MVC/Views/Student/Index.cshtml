@@ -1,0 +1,86 @@
+﻿@model List<DINOPOL_ELNET1_MVC.Models.Student>
+
+@{
+    ViewData["Title"] = "Student List";
+}
+
+<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px;">
+    <h2 style="color:#e91e8c;">📋 Student Records</h2>
+    <div style="display:flex; gap:10px;">
+        <a asp-action="Create"
+           style="background:#e91e8c; color:white; padding:10px 20px; border-radius:20px; text-decoration:none; font-weight:bold;">
+            ➕ Add New Student
+        </a>
+        <form asp-action="DeleteAll" method="post"
+              onsubmit="return confirm('Are you sure you want to delete ALL students?');">
+            @Html.AntiForgeryToken()
+            <button type="submit"
+                    style="background:#c2185b; color:white; border:none; padding:10px 20px; border-radius:20px; font-weight:bold; cursor:pointer;">
+                🗑 Delete All
+            </button>
+        </form>
+    </div>
+</div>
+
+@if (Model != null && Model.Count > 0)
+{
+    <div style="background:white; border-radius:16px; box-shadow:0 2px 10px rgba(0,0,0,0.08); overflow:hidden;">
+        <table style="width:100%; border-collapse:collapse;">
+            <thead>
+                <tr style="background:#f48fb1; color:white;">
+                    <th style="padding:14px 20px; text-align:left;">#</th>
+                    <th style="padding:14px 20px; text-align:left;">Name</th>
+                    <th style="padding:14px 20px; text-align:left;">Course</th>
+                    <th style="padding:14px 20px; text-align:left;">Age</th>
+                    <th style="padding:14px 20px; text-align:left;">Status</th>
+                    <th style="padding:14px 20px; text-align:left;">Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var student in Model)
+                {
+                    <tr style="border-bottom:1px solid #fce4ec;">
+                        <td style="padding:14px 20px;">@student.Id</td>
+                        <td style="padding:14px 20px;"><strong>@student.Name</strong></td>
+                        <td style="padding:14px 20px;">@student.Course</td>
+                        <td style="padding:14px 20px;">@student.Age</td>
+                        <td style="padding:14px 20px;">
+                            @if (student.Age >= 18)
+                            {
+                                <span style="background:#fce4ec; color:#e91e8c; padding:4px 14px; border-radius:20px; font-weight:bold; font-size:0.85rem;">
+                                    🌸 Adult
+                                </span>
+                            }
+                            else
+                            {
+                                <span style="background:#fff9c4; color:#f57f17; padding:4px 14px; border-radius:20px; font-weight:bold; font-size:0.85rem;">
+                                    🌼 Minor
+                                </span>
+                            }
+                        </td>
+                        <td style="padding:14px 20px;">
+                            <form asp-action="Delete" asp-route-id="@student.Id" method="post">
+                                @Html.AntiForgeryToken()
+                                <button type="submit"
+                                        style="background:#f48fb1; color:white; border:none; padding:7px 16px; border-radius:20px; cursor:pointer; font-weight:bold;">
+                                    🗑 Delete
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+else
+{
+    <div style="text-align:center; background:white; padding:50px; border-radius:16px;">
+        <div style="font-size:3rem;">🌸</div>
+        <p style="color:#888; margin:15px 0 20px;">No students yet. Add your first student!</p>
+        <a asp-action="Create"
+           style="background:#e91e8c; color:white; padding:10px 24px; border-radius:20px; text-decoration:none; font-weight:bold;">
+            ➕ Add First Student
+        </a>
+    </div>
+}
