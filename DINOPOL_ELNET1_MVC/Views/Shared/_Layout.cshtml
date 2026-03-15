@@ -3,65 +3,43 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Student Information System - @ViewData["Title"]</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #fce4ec;
-        }
-
-        nav {
-            background: #e91e8c;
-            padding: 12px 30px;
-            display: flex;
-            gap: 15px;
-            align-items: center;
-        }
-
-            nav a {
-                color: white;
-                text-decoration: none;
-                font-weight: bold;
-                padding: 8px 16px;
-                border-radius: 20px;
-            }
-
-                nav a:hover {
-                    background: rgba(255,255,255,0.3);
-                }
-
-        .content {
-            max-width: 1000px;
-            margin: 30px auto;
-            padding: 0 20px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background: #e91e8c;
-            color: white;
-            margin-top: 50px;
-        }
-    </style>
+    <title>Student Information System</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
 </head>
 <body>
-    <nav>
-        <a asp-controller="Home" asp-action="Index">🌸 Student Info</a>
-        <a asp-controller="Student" asp-action="Index">📋 Students</a>
-        <a asp-controller="Student" asp-action="Create">➕ Add Student</a>
+
+    <!-- Main Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="/">Student Information System</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link @(ViewContext.RouteData.Values["controller"]?.ToString() == "Home" ? "active" : "")"
+                           asp-controller="Home" asp-action="Index">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link @(ViewContext.RouteData.Values["controller"]?.ToString() == "Student" ? "active" : "")"
+                           asp-controller="Student" asp-action="Index">Students</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
     </nav>
 
-    <partial name="_Header" />
-
-    <div class="content">
+    <div class="container mt-4">
         @RenderBody()
     </div>
+
+    <!-- FOOTER REMOVED -->
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

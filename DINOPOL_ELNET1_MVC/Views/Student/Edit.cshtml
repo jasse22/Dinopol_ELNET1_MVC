@@ -1,0 +1,53 @@
+﻿@model Dinopol_ELNET1_MVC.Models.Student
+
+<div class="container mt-4">
+    <div class="card p-4 shadow-sm" style="max-width: 550px; margin: auto;">
+
+        <h3 class="mb-3">✏️ Edit Student</h3>
+
+        <form asp-action="Edit" method="post">
+            @Html.AntiForgeryToken()
+
+            <!-- ID Number Field (Editable) -->
+            <div class="mb-3">
+                <label asp-for="Id" class="form-label fw-bold">ID Number</label>
+                <input asp-for="Id" type="number" class="form-control" placeholder="Enter ID number" required />
+                <span asp-validation-for="Id" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Name" class="form-label fw-bold">Full Name</label>
+                <input asp-for="Name" class="form-control" placeholder="Enter full name" required />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Course" class="form-label fw-bold">Course</label>
+                <select asp-for="Course" class="form-control" required>
+                    <option value="" disabled selected>-- Select Course --</option>
+                    <option value="BSIT">BSIT</option>
+                    <option value="BSCA">BSCA</option>
+                    <option value="BSBA">BSBA</option>
+                    <option value="BSHM">BSHM</option>
+                </select>
+                <span asp-validation-for="Course" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Age" class="form-label fw-bold">Age</label>
+                <input asp-for="Age" type="number" class="form-control" placeholder="Enter age" required />
+                <span asp-validation-for="Age" class="text-danger"></span>
+            </div>
+
+            <div class="d-flex gap-2 mt-3">
+                <button type="submit" class="btn btn-success px-4">
+                    💾 Save Changes
+                </button>
+                <a asp-action="Index" class="btn btn-secondary px-4">
+                    ✖️ Cancel
+                </a>
+            </div>
+
+        </form>
+    </div>
+</div>

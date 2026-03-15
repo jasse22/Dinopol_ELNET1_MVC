@@ -1,9 +1,8 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using DINOPOL_ELNET1_MVC.Data;
-using DINOPOL_ELNET1_MVC.Models;
+using Dinopol_ELNET1_MVC.Data;
+using Dinopol_ELNET1_MVC.Models;
 
-namespace DINOPOL_ELNET1_MVC.Controllers
+namespace Dinopol_ELNET1_MVC.Controllers
 {
     public class StudentController : Controller
     {
@@ -14,52 +13,97 @@ namespace DINOPOL_ELNET1_MVC.Controllers
             _context = context;
         }
 
-        public async Task<IActionResult> Index()
+        // GET: /Student/Index
+        public IActionResult Index()
         {
-            List<Student> students = await _context.Students.ToListAsync();
+            List<Student> students = _context.Students.ToList();
             return View(students);
         }
 
+        // POST: /Student/Index
+        [HttpPost]
+        public IActionResult Index(Student student)
+        {
+            if (ModelState.IsValid)
+            {
+                _context.Students.Add(student);
+                _context.SaveChanges();
+            }
+            return RedirectToAction("Index");
+        }
+
+        // GET: /Student/Create
         public IActionResult Create()
         {
             return View();
         }
 
+        // POST: /Student/Create
         [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Create(
-            [Bind("Id,Name,Course,Age")] Student student)
+        public IActionResult Create(Student student)
         {
             if (ModelState.IsValid)
             {
-                _context.Add(student);
-                await _context.SaveChangesAsync();
-                return RedirectToAction(nameof(Index));
+                _context.Students.Add(student);
+                _context.SaveChanges();
+                return RedirectToAction("Index");
             }
             return View(student);
         }
 
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Delete(int id)
+        // GET: /Student/Edit/id
+        public IActionResult Edit(int id)
         {
-            var student = await _context.Students.FindAsync(id);
+            var student = _context.Students.Find(id);
+            if (student == null)
+            {
+                return NotFound();
+            }
+            return View(student);
+        }
+
+        // POST: /Student/Edit/id
+        [HttpPost]
+        public IActionResult Edit(Student student)
+        {
+            if (ModelState.IsValid)
+            {
+                var existingStudent = _context.Students.Find(student.Id);
+                if (existingStudent == null)
+                {
+                    return NotFound();
+                }
+
+                existingStudent.Name = student.Name;
+                existingStudent.Course = student.Course;
+                existingStudent.Age = student.Age;
+
+                _context.SaveChanges();
+                return RedirectToAction("Index");
+            }
+            return View(student);
+        }
+
+        // GET: /Student/Delete/id
+        public IActionResult Delete(int id)
+        {
+            var student = _context.Students.Find(id);
             if (student != null)
             {
                 _context.Students.Remove(student);
-                await _context.SaveChangesAsync();
+                _context.SaveChanges();
             }
-            return RedirectToAction(nameof(Index));
+            return RedirectToAction("Index");
         }
-        // POST: Student/DeleteAll
+
+        // POST: /Student/DeleteAll
         [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> DeleteAll()
+        public IActionResult DeleteAll()
         {
-            var allStudents = await _context.Students.ToListAsync();
+            var allStudents = _context.Students.ToList();
             _context.Students.RemoveRange(allStudents);
-            await _context.SaveChangesAsync();
-            return RedirectToAction(nameof(Index));
+            _context.SaveChanges();
+            return RedirectToAction("Index");
         }
     }
 }
