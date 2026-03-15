@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "dY9pa2uvxRo=",
+  "dgSpecHash": "NRcPr/2BPjI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\miras\\source\\repos\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj",
+  "projectFilePath": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\miras\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\miras\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

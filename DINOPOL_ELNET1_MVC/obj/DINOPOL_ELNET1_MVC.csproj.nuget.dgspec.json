@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\miras\\source\\repos\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj": {}
+    "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj": {}
   },
   "projects": {
-    "C:\\Users\\miras\\source\\repos\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj": {
+    "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\miras\\source\\repos\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj",
+        "projectUniqueName": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj",
         "projectName": "Dinopol_ELNET1_MVC",
-        "projectPath": "C:\\Users\\miras\\source\\repos\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj",
+        "projectPath": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC.csproj",
         "packagesPath": "C:\\Users\\miras\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\miras\\source\\repos\\Dinopol_ELNET1_MVC\\Dinopol_ELNET1_MVC\\obj\\",
+        "outputPath": "C:\\Users\\miras\\source\\repos\\DINOPOL_ELNET1_MVC\\Dinopol_ELNET1_MVC\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

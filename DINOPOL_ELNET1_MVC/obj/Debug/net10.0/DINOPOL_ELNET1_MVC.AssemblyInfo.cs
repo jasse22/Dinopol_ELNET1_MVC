@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Dinopol_ELNET1_MVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b96528f2bc90419e9ea29d539b1d0411280dcc6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3542755a803f23f0a90c5055cb8a62c278551130")]
 [assembly: System.Reflection.AssemblyProductAttribute("Dinopol_ELNET1_MVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Dinopol_ELNET1_MVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
